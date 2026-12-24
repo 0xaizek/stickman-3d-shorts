@@ -28,8 +28,8 @@ Setelah naskah berubah, waktu `at` di `shots.js` harus dicocokkan lagi dengan `t
 Aturan kerja: [ATURAN.md](ATURAN.md).
 
 ## Video baru
-Pada akhir setiap video, beri tag git (`short-01`, `short-02`, ...). Untuk video berikutnya, ganti `script.json`, `src/shots.js`, dan `NASKAH.md`; mesin (`world`, `actor`, `fire`, `main`) dipakai ulang dan ditambah seperlunya. Buka tag lama untuk merender ulang video lama. File video tidak disimpan di repo karena terlalu besar.
+Untuk video berikutnya, ganti `script.json`, `src/shots.js`, dan `NASKAH.md`; mesin (`world`, `actor`, `fire`, `main`) dipakai ulang dan ditambah seperlunya. Setelah final, salin `script.json`, `timing.json`, `NASKAH.md`, dan `src/shots.js` ke `videos/short-NN/`. Jika mesin berubah besar, catat commit mesin yang dipakai di tabel ini agar video lama bisa dirender ulang. File video tidak disimpan di repo karena terlalu besar.
 
-| Tag | Video |
-|---|---|
-| `short-01` | Why He Lit a Fire to Escape a Fire (Mann Gulch, 1949) |
+| Arsip | Video | Commit mesin |
+|---|---|---|
+| `videos/short-01` | Why He Lit a Fire to Escape a Fire (Mann Gulch, 1949) | `afe566e` |
