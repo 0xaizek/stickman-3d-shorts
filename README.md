@@ -15,6 +15,7 @@ Mesin Short stickman 3D (three.js, dirender di CPU, tanpa GPU). Setiap frame ada
 
 ## Menjalankan
 Perlu Node 22 + Playwright (Chromium), ffmpeg, ImageMagick, Python (`kokoro-onnx faster-whisper scipy soundfile`), dan model Kokoro v1.0 di `/tmp/tts/m/`.
+Model: [kokoro-v1.0.onnx dan voices-v1.0.bin](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0).
 Jika Playwright tidak terpasang di `/opt/node22`, isi variabel `PW` dengan lokasinya.
 ```
 npm i
@@ -25,3 +26,10 @@ node render.js out/final.mp4 1080 30 4
 ```
 Setelah naskah berubah, waktu `at` di `shots.js` harus dicocokkan lagi dengan `timing.json`.
 Aturan kerja: [ATURAN.md](ATURAN.md).
+
+## Video baru
+Pada akhir setiap video, beri tag git (`short-01`, `short-02`, ...). Untuk video berikutnya, ganti `script.json`, `src/shots.js`, dan `NASKAH.md`; mesin (`world`, `actor`, `fire`, `main`) dipakai ulang dan ditambah seperlunya. Buka tag lama untuk merender ulang video lama. File video tidak disimpan di repo karena terlalu besar.
+
+| Tag | Video |
+|---|---|
+| `short-01` | Why He Lit a Fire to Escape a Fire (Mann Gulch, 1949) |
