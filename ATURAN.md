@@ -1,15 +1,22 @@
 # Aturan kerja untuk setiap Short
 
+## Seri: Office Survival Guide (berlaku sejak 28 Des 2026)
+- Tagline: *Learn the Rules Nobody Taught You.* Cara bertahan, berkembang, dan mendapat keuntungan di dunia kerja tanpa mengorbankan diri sendiri.
+- Penonton: fresh graduate, karyawan 20-35 tahun, job seeker, karyawan corporate, orang yang mau pindah kerja atau nego gaji.
+- Pilar: HR Secrets, Office Politics, Career Hacks, Workplace Survival, Salary & Benefits, Corporate Psychology.
+- Formula: HOOK → REALITY → WHY → HOW → EXAMPLE → TAKEAWAY. EXAMPLE memuat kalimat yang bisa langsung ditiru. TAKEAWAY adalah kejutan penutup yang menyambung ke kalimat 1, bukan salam penutup.
+- Narasi berbahasa Indonesia.
+
 ## Alur
-1. Tawarkan 3 fakta nyata (judul + sumber primer), cek dulu di YouTube apakah topiknya sudah jenuh. Rekomendasikan satu, tunggu pilihan Aizek.
+1. Setiap Aizek minta, tawarkan 3 ide dari pilar di atas (judul + sumber, utamakan penelitian), cek dulu di YouTube apakah topiknya sudah jenuh. Rekomendasikan satu, tunggu pilihan Aizek.
 2. Naskah → narasi → shot → pemeriksaan gambar → kirim naskah + preview → **tunggu persetujuan** → render final.
 
-## Naskah (60-70 detik, sekitar 180 kata)
-- Kalimat 1: "He ..." melakukan hal yang tampak bodoh. Tanpa salam atau logo. Terlihat di gambar sebelum detik 1,5.
+## Naskah (60-70 detik; jumlah kata mengikuti tempo suara Indonesia)
+- Kalimat 1 (HOOK): "Dia ..." melakukan hal yang tampak bodoh, atau pernyataan kontroversial yang relatable. Tanpa salam atau logo. Terlihat di gambar sebelum detik 1,5.
 - Taruhan jelas sebelum detik 12. Ada orang yang menolak atau mengejek.
-- Mekanisme baru dijelaskan di 15 detik terakhir. Jangan bocorkan lebih awal.
+- WHY boleh memberi petunjuk, tetapi jawaban lengkap ditahan sampai akhir.
 - Kalimat terakhir menggantung dan menyambung ke kalimat 1. Pose, kamera, dan cahaya frame akhir = frame awal.
-- Setiap klaim harus ada di sumber. Kutipan dan angka tidak dibesar-besarkan. Kematian tidak diperlihatkan.
+- Setiap klaim harus ada di sumber. Kutipan dan angka tidak dibesar-besarkan. Tokoh dan dialog boleh rekaan, tetapi hasil penelitian tidak; sebut jika itu simulasi. Kematian tidak diperlihatkan.
 
 ## Shot
 - Ganti gambar tiap 2-4 detik; tiap shot menambah informasi baru.
