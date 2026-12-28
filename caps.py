@@ -17,16 +17,18 @@ while i<len(S):
         for k in range(i,j): tm[k]=(s+(e-s)*(k-i)/(j-i),s+(e-s)*(k-i+1)/(j-i))
         i=j
     else: i+=1
-HOT={'wildfire','fire','flames','match','burn','burned','home','alone','thirteen','sixteen','around','twice','lit','climbs'}
-JOIN={'a','an','the','to','of','in','it','on','his','he','so','and','at','was','had','for','as','by','i','if'}
+CF=json.load(open('script.json'));HOT=set(CF.get('hot',[]))
+JOIN={'a','an','the','to','of','in','it','on','his','he','so','and','at','was','had','for','as','by','i','if',
+ 'di','ke','ada','ini','itu','yang','dia','dan','dari','bu','lalu','cuma','dua','tapi','jadi','tetap','sang','ibu','saja','satu','lima','enam','tujuh','sampai','dulu','sekitar','mau','kita','koma','ratus','saya','posisi','hrd','juga','pasti'}
 caps=[];cur=None
 for i,(w,l) in enumerate(S):
     s=max(tm[i][0],l['s']); c=re.sub(r'[,.?]$','',w)
-    if cur and cur['l'] is l and len(cur['ws'])<2 and n(cur['ws'][-1]) in JOIN and len(cur['w'])+len(c)<13 and not re.search(r'[,.!?]$',cur['raw']): cur['w']+=' '+c;cur['ws'].append(c);cur['raw']=w
+    if cur and cur['l'] is l and n(cur['ws'][-1]) in('ratus','koma'): cur['w']+=' '+c;cur['ws'].append(c);cur['raw']=w  # angka tidak dipotong
+    elif cur and cur['l'] is l and len(cur['ws'])<2 and n(cur['ws'][-1]) in JOIN and len(cur['w'])+len(c)<14 and not re.search(r'[,.!?]$',cur['raw']): cur['w']+=' '+c;cur['ws'].append(c);cur['raw']=w
     else: cur=dict(w=c,ws=[c],raw=w,l=l,s=s);caps.append(cur)
 out=[]
 for k,c in enumerate(caps):
     e=caps[k+1]['s'] if k+1<len(caps) else T['dur']
     if k+1<len(caps) and caps[k+1]['l'] is not c['l']: e=min(e,c['l']['e']+.18)
     out.append(dict(w=c['w'],s=round(c['s'],3),e=round(e,3),hot=any(n(x) in HOT for x in c['ws'])))
-T['caps']=out; json.dump(T,open('timing.json','w'),indent=0); print(' | '.join(c['w'] for c in out)); print(min(c['e']-c['s'] for c in out))
+T['caps']=out; json.dump(T,open('timing.json','w'),indent=0,ensure_ascii=False); print(' | '.join(c['w'] for c in out)); print(min(c['e']-c['s'] for c in out))
